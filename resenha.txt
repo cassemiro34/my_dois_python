@@ -1,0 +1,5 @@
+idade_ano = 98
+dias = 365
+
+resultado = idade_ano * dias
+print("idade em dias:",resultado)
